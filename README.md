@@ -16,6 +16,6 @@ Compiled and tested natively in TempleOS 5.03 on December 8, 2026. The screensho
 
 ## Ownership and hosting
 
-Developed by James Temple. This is a [Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC) project hosted under the James-HoneyBadger personal GitHub account as an exception to the usual separation of LLC and personal repositories. Personal hosting does not change project ownership. The upstream TesseraGrid project remains in the LLC organization.
+Developed and maintained by James Temple as a personal retrocomputing project. The [upstream TesseraGrid project](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) remains in the LLC organization. Its existing MIT grant and copyright notices are preserved.
 
-MIT license.
+[MIT license](LICENSE). See [NOTICE.md](NOTICE.md) for port and upstream attribution.
