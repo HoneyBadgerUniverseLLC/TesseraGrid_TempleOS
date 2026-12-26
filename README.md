@@ -1,5 +1,7 @@
 # TesseraGrid for TempleOS
 
+[Project Wiki](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS/wiki)
+
 A native HolyC port of [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid), a cellular automata laboratory.
 
 ![TesseraGrid running on TempleOS 5.03, December 8, 2026](docs/screenshot.png)
