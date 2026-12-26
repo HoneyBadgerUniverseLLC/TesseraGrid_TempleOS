@@ -1,5 +1,9 @@
 # TesseraGrid for TempleOS
 
+<!-- hbu-portfolio-badges -->
+[![Release](https://img.shields.io/github/v/release/James-HoneyBadger/TesseraGrid_TempleOS?include_prereleases)](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS/releases) [![License](https://img.shields.io/github/license/James-HoneyBadger/TesseraGrid_TempleOS)](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 [Project Wiki](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS/wiki)
 
 A native HolyC port of [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid), a cellular automata laboratory.
